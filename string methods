@@ -1,0 +1,32 @@
+import java.util.Scanner;
+public class substring {
+    public static void main(String[] args){
+
+        Scanner scanner = new Scanner(System.in);
+
+
+         String email2;
+         String domain2;
+         String username2;
+        String email = "siddhu@gmail.com";
+        String username = email.substring(0,6);
+        String domain = email.substring(7);// if we dont specify last index,it will take from 7 and till end.
+        System.out.println(username);
+        System.out.println(domain);
+
+        System.out.print("Enter your mail: ");
+        email2 = scanner.nextLine();
+
+        if(email2.contains("@")){
+            username2 = email2.substring(0,email2.indexOf("@"));
+            domain2 = email2.substring(email2.indexOf("@")+1);
+            System.out.println(username2);
+            System.out.println(domain2);
+        }
+        else{
+            System.out.println("Enter a valid email");
+        }
+
+scanner.close();
+    }
+}
